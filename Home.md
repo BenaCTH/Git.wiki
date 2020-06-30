@@ -5,8 +5,7 @@
 
 # TortoiseGit介绍
 - [TortoiseGit安装及初始化](/GitLab/tortoise-git.md)
-- [TortoiseGti基本功能使用方法](tortoisegit.md)
-https://git.avepoint.net/SCM/Documents/blob/master/Git/tortoisegit.md
+
 
 本文主要介绍在使用Git版本控制系统需要注意的一些事项, 如果需要对了解Git的功能及使用，可以查看Git介绍
 
